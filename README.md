@@ -17,3 +17,5 @@ With Gleam 1.14 or later and Node.js installed, run this from the repo folder.
 ```sh
 gleam dev
 ```
+
+[Open the local app](http://localhost:8000)
